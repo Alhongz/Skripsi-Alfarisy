@@ -1,0 +1,29 @@
+# Dataset besar — jangan di-push ke GitHub
+data/raw/
+data/eve_json/
+data/ground_truth/
+data/processed/
+*.pcap
+*.zip
+
+# Model binary
+models/
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+*.egg-info/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
